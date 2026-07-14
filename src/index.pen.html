@@ -1,0 +1,1087 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Tech Expo 2026</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+background:#06162f;
+color:white;
+overflow-x:hidden;
+}
+
+/* Background */
+
+body::before{
+content:'';
+position:fixed;
+width:100%;
+height:100%;
+background:
+radial-gradient(circle at 20% 20%,rgba(255,255,255,.12),transparent 30%),
+radial-gradient(circle at 80% 10%,rgba(0,132,255,.25),transparent 25%),
+radial-gradient(circle at 70% 70%,rgba(255,255,255,.08),transparent 25%);
+z-index:-1;
+}
+
+/* Navbar */
+
+nav{
+position:fixed;
+top:20px;
+left:50%;
+transform:translateX(-50%);
+width:90%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:18px 40px;
+background:rgba(255,255,255,.08);
+backdrop-filter:blur(18px);
+border:1px solid rgba(255,255,255,.15);
+border-radius:18px;
+box-shadow:
+0 15px 35px rgba(0,0,0,.45),
+inset 0 1px 1px rgba(255,255,255,.2);
+z-index:1000;
+}
+
+.logo{
+font-size:28px;
+font-weight:700;
+color:white;
+}
+
+.logo span{
+color:#4da6ff;
+}
+
+nav ul{
+display:flex;
+list-style:none;
+gap:35px;
+}
+
+nav ul li a{
+text-decoration:none;
+color:white;
+font-weight:500;
+transition:.3s;
+}
+
+nav ul li a:hover{
+color:#4da6ff;
+}
+
+/* Hero */
+
+.hero{
+height:100vh;
+display:flex;
+align-items:center;
+justify-content:space-between;
+padding:0 10%;
+}
+
+.hero-text{
+width:55%;
+}
+
+.hero-text h1{
+font-size:70px;
+line-height:1.1;
+margin-bottom:25px;
+}
+
+.hero-text span{
+color:#57b3ff;
+}
+
+.hero-text p{
+font-size:20px;
+opacity:.85;
+line-height:1.8;
+margin-bottom:40px;
+}
+
+.btn{
+display:inline-block;
+padding:18px 42px;
+background:white;
+color:#082245;
+font-weight:700;
+text-decoration:none;
+border-radius:14px;
+box-shadow:
+0 12px 25px rgba(255,255,255,.25),
+0 0 35px rgba(70,160,255,.45);
+transition:.3s;
+}
+
+.btn:hover{
+transform:translateY(-8px);
+}
+
+/* 3D Cube */
+
+.hero-box{
+width:360px;
+height:360px;
+display:flex;
+align-items:center;
+justify-content:center;
+perspective:1200px;
+}
+
+.cube{
+width:250px;
+height:250px;
+position:relative;
+transform-style:preserve-3d;
+animation:rotateCube 12s linear infinite;
+}
+
+.face{
+position:absolute;
+width:250px;
+height:250px;
+background:rgba(255,255,255,.1);
+border:2px solid rgba(255,255,255,.25);
+backdrop-filter:blur(20px);
+box-shadow:
+0 20px 45px rgba(0,0,0,.45),
+inset 0 0 25px rgba(255,255,255,.15);
+}
+
+.front{transform:translateZ(125px);}
+.back{transform:rotateY(180deg) translateZ(125px);}
+.left{transform:rotateY(-90deg) translateZ(125px);}
+.right{transform:rotateY(90deg) translateZ(125px);}
+.top{transform:rotateX(90deg) translateZ(125px);}
+.bottom{transform:rotateX(-90deg) translateZ(125px);}
+
+@keyframes rotateCube{
+
+0%{
+transform:rotateX(0deg) rotateY(0deg);
+}
+
+100%{
+transform:rotateX(360deg) rotateY(360deg);
+}
+
+}
+
+/* Sections */
+
+section{
+padding:100px 10%;
+}
+
+.title{
+font-size:48px;
+text-align:center;
+margin-bottom:60px;
+}
+
+/* Cards */
+
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:35px;
+}
+
+.card{
+background:rgba(255,255,255,.08);
+border:1px solid rgba(255,255,255,.15);
+backdrop-filter:blur(18px);
+padding:35px;
+border-radius:25px;
+box-shadow:
+0 20px 45px rgba(0,0,0,.45),
+inset 0 1px 2px rgba(255,255,255,.2);
+transition:.4s;
+transform-style:preserve-3d;
+}
+
+.card:hover{
+transform:
+translateY(-15px)
+rotateX(8deg)
+rotateY(-8deg);
+}
+
+.card h2{
+margin-bottom:20px;
+color:#79c3ff;
+}
+
+.card p{
+line-height:1.8;
+opacity:.85;
+}
+
+/* Footer */
+
+footer{
+padding:35px;
+text-align:center;
+background:#04111f;
+margin-top:80px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<nav>
+
+<div class="logo">
+TECH <span>EXPO</span> 2026
+</div>
+
+<ul>
+
+<li><a href="#">Home</a></li>
+<li><a href="#about">About</a></li>
+<li><a href="#events">Events</a></li>
+<li><a href="#tech">Technology</a></li>
+<li><a href="#contact">Contact</a></li>
+
+</ul>
+
+</nav>
+
+<section class="hero">
+
+<div class="hero-text">
+
+<h1>
+Welcome to
+<span>Tech Expo 2026</span>
+</h1>
+
+<p>
+
+Discover the latest innovations in Artificial Intelligence,
+Robotics, Cyber Security, Virtual Reality and Future Technologies.
+Experience the biggest technology exhibition of the year.
+
+</p>
+
+<a href="#" class="btn">
+Register Now
+</a>
+
+</div>
+
+<div class="hero-box">
+
+<div class="cube">
+
+<div class="face front"></div>
+<div class="face back"></div>
+<div class="face left"></div>
+<div class="face right"></div>
+<div class="face top"></div>
+<div class="face bottom"></div>
+
+</div>
+
+</div>
+
+</section>
+<!-- ================= ABOUT ================= -->
+
+<section id="about">
+
+<h1 class="title">
+About Tech Expo 2026
+</h1>
+
+<div class="grid">
+
+<div class="card">
+
+<h2>🚀 Innovation</h2>
+
+<p>
+Tech Expo 2026 brings together the latest innovations in Artificial Intelligence,
+Machine Learning, Robotics, and Smart Devices. Visitors can explore live demonstrations
+of future technologies.
+</p>
+
+</div>
+
+<div class="card">
+
+<h2>🌎 Global Companies</h2>
+
+<p>
+Leading technology companies from around the world will showcase their newest products,
+software solutions, gadgets, and digital services.
+</p>
+
+</div>
+
+<div class="card">
+
+<h2>🎯 Learning</h2>
+
+<p>
+Attend inspiring workshops, coding competitions, seminars, and hands-on training
+sessions conducted by industry professionals.
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ================= EVENTS ================= -->
+
+<section id="events">
+
+<h1 class="title">
+Featured Events
+</h1>
+
+<div class="grid">
+
+<div class="card">
+
+<h2>🤖 Robotics Show</h2>
+
+<p>
+Watch intelligent robots perform real-life tasks and compete in exciting challenges.
+</p>
+
+</div>
+
+<div class="card">
+
+<h2>🧠 AI Exhibition</h2>
+
+<p>
+Explore Artificial Intelligence applications including Chatbots, Automation,
+Healthcare AI and Smart Systems.
+</p>
+
+</div>
+
+<div class="card">
+
+<h2>🥽 VR Experience</h2>
+
+<p>
+Step inside virtual worlds using modern VR headsets and interactive gaming technology.
+</p>
+
+</div>
+
+<div class="card">
+
+<h2>🔒 Cyber Security</h2>
+
+<p>
+Learn ethical hacking, digital safety, cyber defence, and network protection from experts.
+</p>
+
+</div>
+
+<div class="card">
+
+<h2>💻 Coding Arena</h2>
+
+<p>
+Participate in coding competitions where students solve programming problems and win prizes.
+</p>
+
+</div>
+
+<div class="card">
+
+<h2>🚁 Drone Zone</h2>
+
+<p>
+Experience drone racing, aerial photography demonstrations, and autonomous flying systems.
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ================= TECHNOLOGY ================= -->
+
+<section id="tech">
+
+<h1 class="title">
+Latest Technologies
+</h1>
+
+<div class="grid">
+
+<div class="card">
+
+<h2>Artificial Intelligence</h2>
+
+<p>
+Smart assistants, automation, predictive systems and machine learning solutions.
+</p>
+
+</div>
+
+<div class="card">
+
+<h2>Cloud Computing</h2>
+
+<p>
+Secure cloud storage, online collaboration, and enterprise cloud services.
+</p>
+
+</div>
+
+<div class="card">
+
+<h2>Internet of Things</h2>
+
+<p>
+Connected homes, wearable devices and smart city technologies.
+</p>
+
+</div>
+
+<div class="card">
+
+<h2>Blockchain</h2>
+
+<p>
+Modern blockchain solutions, cryptocurrency innovations and secure digital transactions.
+</p>
+
+</div>
+
+<div class="card">
+
+<h2>5G Technology</h2>
+
+<p>
+Ultra-fast internet connectivity and future communication systems.
+</p>
+
+</div>
+
+<div class="card">
+
+<h2>Quantum Computing</h2>
+
+<p>
+Discover next-generation computing capable of solving highly complex problems.
+</p>
+
+</div>
+
+</div>
+
+</section>
+<div class="network">
+
+<span style="top:10%;width:400px;left:-300px;"></span>
+
+<span style="top:28%;width:500px;left:-500px;animation-delay:2s;"></span>
+
+<span style="top:48%;width:600px;left:-400px;animation-delay:4s;"></span>
+
+<span style="top:68%;width:700px;left:-500px;animation-delay:1s;"></span>
+
+<span style="top:85%;width:500px;left:-400px;animation-delay:5s;"></span>
+
+<div class="dot" style="left:12%;top:20%;"></div>
+<div class="dot" style="left:28%;top:70%;animation-delay:2s;"></div>
+<div class="dot" style="left:52%;top:32%;animation-delay:4s;"></div>
+<div class="dot" style="left:72%;top:58%;animation-delay:6s;"></div>
+<div class="dot" style="left:88%;top:18%;animation-delay:1s;"></div>
+
+</div>
+<script src="https://cdn.jsdelivr.net/npm/particles.js@2.0.0/particles.min.js"></script>
+
+<div id="particles-js"></div>
+<div class="cursor"></div>
+<script>
+
+const cursor=document.querySelector(".cursor");
+
+document.addEventListener("mousemove",(e)=>{
+
+cursor.style.left=e.clientX-15+"px";
+
+cursor.style.top=e.clientY-15+"px";
+
+});
+
+</script>
+<script>
+
+const observer=new IntersectionObserver((entries)=>{
+
+entries.forEach(entry=>{
+
+if(entry.isIntersecting){
+
+entry.target.classList.add("show");
+
+}
+
+});
+
+});
+
+document.querySelectorAll("section,.card").forEach(el=>{
+
+el.classList.add("hidden");
+
+observer.observe(el);
+
+});
+
+</script>
+<script>
+
+document.querySelectorAll(".card").forEach(card=>{
+
+card.addEventListener("mousemove",(e)=>{
+
+const rect=card.getBoundingClientRect();
+
+const x=e.clientX-rect.left;
+
+const y=e.clientY-rect.top;
+
+const rotateY=(x-rect.width/2)/12;
+
+const rotateX=-(y-rect.height/2)/12;
+
+card.style.transform=
+
+`perspective(1000px)
+rotateX(${rotateX}deg)
+rotateY(${rotateY}deg)
+scale(1.05)`;
+
+});
+
+card.addEventListener("mouseleave",()=>{
+
+card.style.transform="perspective(1000px) rotateX(0) rotateY(0)";
+
+});
+
+});
+
+</script>
+<!-- ================= CONTACT ================= -->
+
+<section id="contact">
+
+<h1 class="title">Contact Us</h1>
+
+<div class="contact-container">
+
+<div class="contact-info card">
+
+<h2>Get In Touch</h2>
+
+<p>📍 APSACS Barotha, Attock, Pakistan</p>
+
+<p>📧 info@techexpo2026.com</p>
+
+<p>🌐 www.techexpo2026.com</p>
+
+<div class="socials">
+
+</div>
+
+</div>
+
+</section>
+<script>
+
+const scene = new THREE.Scene();
+
+scene.fog = new THREE.FogExp2(0x04142d,0.001);
+
+const camera = new THREE.PerspectiveCamera(
+45,
+window.innerWidth/window.innerHeight,
+0.1,
+2000
+);
+
+camera.position.set(0,0,12);
+
+const renderer = new THREE.WebGLRenderer({
+alpha:true,
+antialias:true
+});
+
+renderer.setPixelRatio(window.devicePixelRatio);
+
+renderer.setSize(
+window.innerWidth,
+window.innerHeight
+);
+
+renderer.outputColorSpace = THREE.SRGBColorSpace;
+
+document.getElementById("globe").appendChild(renderer.domElement);
+
+/* Lights */
+
+scene.add(new THREE.AmbientLight(0xffffff,.7));
+
+const light=new THREE.PointLight(0x55ccff,5);
+
+light.position.set(10,8,10);
+
+scene.add(light);
+
+/* Globe */
+
+const globe=new THREE.Mesh(
+
+new THREE.SphereGeometry(2.3,128,128),
+
+new THREE.MeshPhysicalMaterial({
+
+color:0x0c5cff,
+
+transmission:.8,
+
+roughness:.05,
+
+metalness:.5,
+
+clearcoat:1,
+
+emissive:0x1b6cff,
+
+emissiveIntensity:.5
+
+})
+
+);
+
+scene.add(globe);
+
+/* Wireframe */
+
+const wire=new THREE.Mesh(
+
+new THREE.SphereGeometry(2.32,64,64),
+
+new THREE.MeshBasicMaterial({
+
+wireframe:true,
+
+transparent:true,
+
+opacity:.18,
+
+color:0xffffff
+
+})
+
+);
+
+scene.add(wire);
+
+/* Orbit Rings */
+
+for(let i=0;i<4;i++){
+
+const ring=new THREE.Mesh(
+
+new THREE.TorusGeometry(3+i*.6,.015,16,250),
+
+new THREE.MeshBasicMaterial({
+
+color:0x55bbff
+
+})
+
+);
+
+ring.rotation.x=Math.PI/2;
+
+ring.rotation.y=i*.5;
+
+scene.add(ring);
+
+}
+
+/* Floating Cubes */
+
+for(let i=0;i<30;i++){
+
+const cube=new THREE.Mesh(
+
+new THREE.BoxGeometry(.25,.25,.25),
+
+new THREE.MeshPhysicalMaterial({
+
+color:0xffffff,
+
+transparent:true,
+
+opacity:.25,
+
+transmission:.8
+
+})
+
+);
+
+cube.position.set(
+
+(Math.random()-.5)*16,
+
+(Math.random()-.5)*12,
+
+(Math.random()-.5)*10
+
+);
+
+cube.userData.speed=Math.random()*0.02+.005;
+
+scene.add(cube);
+
+}
+
+/* Star Field */
+
+const stars=[];
+
+const starGeo=new THREE.SphereGeometry(.03,8,8);
+
+const starMat=new THREE.MeshBasicMaterial({
+
+color:0xffffff
+
+});
+
+for(let i=0;i<1500;i++){
+
+const s=new THREE.Mesh(starGeo,starMat);
+
+s.position.set(
+
+(Math.random()-.5)*120,
+
+(Math.random()-.5)*120,
+
+(Math.random()-.5)*120
+
+);
+
+stars.push(s);
+
+scene.add(s);
+
+}
+
+/* Animation */
+
+function animate(){
+
+requestAnimationFrame(animate);
+
+globe.rotation.y+=0.003;
+
+wire.rotation.y-=0.002;
+
+scene.children.forEach(obj=>{
+
+if(obj.geometry instanceof THREE.BoxGeometry){
+
+obj.rotation.x+=obj.userData.speed;
+
+obj.rotation.y+=obj.userData.speed;
+
+obj.position.y+=Math.sin(Date.now()*0.001+obj.position.x)*0.002;
+
+}
+
+});
+
+camera.position.x=Math.sin(Date.now()*0.0003)*1.5;
+
+camera.lookAt(0,0,0);
+
+renderer.render(scene,camera);
+
+}
+
+animate();
+
+window.addEventListener("resize",()=>{
+
+camera.aspect=window.innerWidth/window.innerHeight;
+
+camera.updateProjectionMatrix();
+
+renderer.setSize(window.innerWidth,window.innerHeight);
+
+});
+
+</script>
+<script>
+
+const scene = new THREE.Scene();
+
+scene.fog = new THREE.FogExp2(0x04142d,0.001);
+
+const camera = new THREE.PerspectiveCamera(
+45,
+window.innerWidth/window.innerHeight,
+0.1,
+2000
+);
+
+camera.position.set(0,0,12);
+
+const renderer = new THREE.WebGLRenderer({
+alpha:true,
+antialias:true
+});
+
+renderer.setPixelRatio(window.devicePixelRatio);
+
+renderer.setSize(
+window.innerWidth,
+window.innerHeight
+);
+
+renderer.outputColorSpace = THREE.SRGBColorSpace;
+
+document.getElementById("globe").appendChild(renderer.domElement);
+
+/* Lights */
+
+scene.add(new THREE.AmbientLight(0xffffff,.7));
+
+const light=new THREE.PointLight(0x55ccff,5);
+
+light.position.set(10,8,10);
+
+scene.add(light);
+
+/* Globe */
+
+const globe=new THREE.Mesh(
+
+new THREE.SphereGeometry(2.3,128,128),
+
+new THREE.MeshPhysicalMaterial({
+
+color:0x0c5cff,
+
+transmission:.8,
+
+roughness:.05,
+
+metalness:.5,
+
+clearcoat:1,
+
+emissive:0x1b6cff,
+
+emissiveIntensity:.5
+
+})
+
+);
+
+scene.add(globe);
+
+/* Wireframe */
+
+const wire=new THREE.Mesh(
+
+new THREE.SphereGeometry(2.32,64,64),
+
+new THREE.MeshBasicMaterial({
+
+wireframe:true,
+
+transparent:true,
+
+opacity:.18,
+
+color:0xffffff
+
+})
+
+);
+
+scene.add(wire);
+
+/* Orbit Rings */
+
+for(let i=0;i<4;i++){
+
+const ring=new THREE.Mesh(
+
+new THREE.TorusGeometry(3+i*.6,.015,16,250),
+
+new THREE.MeshBasicMaterial({
+
+color:0x55bbff
+
+})
+
+);
+
+ring.rotation.x=Math.PI/2;
+
+ring.rotation.y=i*.5;
+
+scene.add(ring);
+
+}
+
+/* Floating Cubes */
+
+for(let i=0;i<30;i++){
+
+const cube=new THREE.Mesh(
+
+new THREE.BoxGeometry(.25,.25,.25),
+
+new THREE.MeshPhysicalMaterial({
+
+color:0xffffff,
+
+transparent:true,
+
+opacity:.25,
+
+transmission:.8
+
+})
+
+);
+
+cube.position.set(
+
+(Math.random()-.5)*16,
+
+(Math.random()-.5)*12,
+
+(Math.random()-.5)*10
+
+);
+
+cube.userData.speed=Math.random()*0.02+.005;
+
+scene.add(cube);
+
+}
+
+/* Star Field */
+
+const stars=[];
+
+const starGeo=new THREE.SphereGeometry(.03,8,8);
+
+const starMat=new THREE.MeshBasicMaterial({
+
+color:0xffffff
+
+});
+
+for(let i=0;i<1500;i++){
+
+const s=new THREE.Mesh(starGeo,starMat);
+
+s.position.set(
+
+(Math.random()-.5)*120,
+
+(Math.random()-.5)*120,
+
+(Math.random()-.5)*120
+
+);
+
+stars.push(s);
+
+scene.add(s);
+
+}
+
+/* Animation */
+
+function animate(){
+
+requestAnimationFrame(animate);
+
+globe.rotation.y+=0.003;
+
+wire.rotation.y-=0.002;
+
+scene.children.forEach(obj=>{
+
+if(obj.geometry instanceof THREE.BoxGeometry){
+
+obj.rotation.x+=obj.userData.speed;
+
+obj.rotation.y+=obj.userData.speed;
+
+obj.position.y+=Math.sin(Date.now()*0.001+obj.position.x)*0.002;
+
+}
+
+});
+
+camera.position.x=Math.sin(Date.now()*0.0003)*1.5;
+
+camera.lookAt(0,0,0);
+
+renderer.render(scene,camera);
+
+}
+
+animate();
+
+window.addEventListener("resize",()=>{
+
+camera.aspect=window.innerWidth/window.innerHeight;
+
+camera.updateProjectionMatrix();
+
+renderer.setSize(window.innerWidth,window.innerHeight);
+
+});
+
+</script>
+<canvas id="network"></canvas>
